@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color:cadetblue;
+  margin:0px;
+  padding:0px;
+}
+
+.port{
+  background-image: url("images/portfolio.png");
+  background-size: cover;
+  height:300px;
+}
+#port-text{
+  text-align:center;
+  font-size:100px;
+  font-family: 'Courier New', Courier, monospace;
+  text-shadow: 5px 5px black;
+  color:white;
+
+}
+
+#pr-im{
+  border-radius:50%;
+  border:5px solid black;
+  width:150px;
+  height:150px;
+  margin-left:10px;
+}
+
+#desc{
+  max-width: 550px;
+  width: 90%;
+  font-size: 24px;
+  line-height: 1;
+  color: white;
+  text-align: left;
+}
+
+.pro-des{
+  display:flex;
+}
+
+#hello{
+    font-family:'Poppins',sans-serif;
+    color:white;
+    font-size:20px;
+}
+
+#name{
+  font-family:'Poppins',sans-serif;
+  font-size:50px;
+  color:#2F80ED;
+}
+
+#role{
+  font-family:'Poppins',sans-serif;
+  font-size:22px;
+  color:white;
+}
+
+#desc{
+  font-family:'Poppins',sans-serif;
+  font-size:15px;
+  color:white;
+  width:1000px;
+}
+
+.pro-des-txt{
+  display:block;
+}
